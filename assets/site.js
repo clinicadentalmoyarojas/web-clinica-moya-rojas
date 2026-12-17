@@ -13,3 +13,14 @@
     }
   });
 })();
+
+(function () {
+  var cs = document.querySelectorAll('.comparador');
+  for (var i = 0; i < cs.length; i++) (function (c) {
+    var r = c.querySelector('.comparador__rango');
+    if (!r) return;
+    var set = function () { c.style.setProperty('--pos', r.value + '%'); };
+    r.addEventListener('input', set);
+    set();
+  })(cs[i]);
+})();
