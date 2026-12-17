@@ -323,3 +323,9 @@ h3 { font-size: 27px; line-height: 1.2; }
   .resenas { padding: 28px; }
   .cifras strong { font-size: 28px; }
 }
+
+/* Cifras animadas en páginas de tratamiento */
+.cifras-trat { background: var(--antracita); color: var(--blanco); padding: 52px 0; }
+.cifras-trat ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px; text-align: center; }
+.cifras-trat strong { display: block; font-family: var(--serif); font-weight: 500; font-size: clamp(44px, 6vw, 64px); line-height: 1; font-variant-numeric: tabular-nums; }
+.cifras-trat span { display: block; margin-top: 8px; color: var(--ocre-claro); font-size: 15px; letter-spacing: .04em; }
