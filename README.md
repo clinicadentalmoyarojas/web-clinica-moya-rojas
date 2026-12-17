@@ -11,3 +11,4 @@ Web estática (HTML + CSS) publicada en Cloudflare (Workers, con archivos estát
 - `_redirects`, `_headers` – configuración de Cloudflare (Workers, con archivos estáticos)
 
 Cloudflare (Workers, con archivos estáticos): sin comando de compilación; directorio de salida `/`.
+
