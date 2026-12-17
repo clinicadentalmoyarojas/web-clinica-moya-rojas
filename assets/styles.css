@@ -197,6 +197,27 @@ h3 { font-size: 27px; line-height: 1.2; }
 .breadcrumb { font-size: 14px; color: var(--texto-3); }
 .breadcrumb a { color: var(--texto-3); }
 
+/* Páginas de tratamiento */
+.trat-img { margin: 0; }
+.trat-img img { width: 100%; height: 100%; max-height: 560px; aspect-ratio: 4 / 5; object-fit: cover; }
+.trat-dos { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.trat-dos p { color: var(--texto-2); margin: 0 0 16px; }
+.trat-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.trat-lista li { position: relative; padding-left: 26px; color: var(--texto-2); }
+.trat-lista li::before { content: ""; position: absolute; left: 0; top: .7em; width: 12px; height: 1px; background: var(--ocre); }
+.faq { max-width: 860px; border-top: 1px solid var(--linea); }
+.faq details { border-bottom: 1px solid var(--linea); padding: 20px 0; }
+.faq summary { cursor: pointer; font-family: var(--serif); font-size: 22px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--ocre-osc); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 12px 0 0; color: var(--texto-2); }
+.cards--2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) {
+  .trat-dos, .cards--2 { grid-template-columns: 1fr; gap: 32px; }
+  .trat-img img { max-height: 420px; aspect-ratio: 16 / 10; }
+}
+
 /* Carabanchel: letra algo mayor */
 .page--carabanchel { font-size: 18px; }
 .page--carabanchel .lead { font-size: 20px; }

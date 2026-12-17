@@ -6,10 +6,12 @@
 /sobre-nosotros         /#historia                 301
 /book-online            /#cita                     301
 /endodoncia             /#especialidades           301
-/ortodoncia             /#especialidades           301
-/implantes              /#especialidades           301
+/ortodoncia             /tratamientos/ortodoncia-adultos/  301
+/implantes              /tratamientos/implantes-dentales/  301
 /periodoncia            /#especialidades           301
-/estética               /#especialidades           301
-/est%C3%A9tica          /#especialidades           301
+/estética               /tratamientos/carillas-dentales/   301
+/est%C3%A9tica          /tratamientos/carillas-dentales/   301
 /radiodiagnóstico       /#tecno-t                 301
 /radiodiagn%C3%B3stico  /#tecno-t                 301
+/tratamientos           /#especialidades           301
+/tratamientos/          /#especialidades           301
