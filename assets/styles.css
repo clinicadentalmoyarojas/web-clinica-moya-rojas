@@ -224,6 +224,9 @@ h3 { font-size: 27px; line-height: 1.2; }
 .comparador__tirador svg { width: 24px; height: 24px; }
 .comparador__rango { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
 .comparador__rango:focus-visible + * , .comparador:focus-within .comparador__tirador { outline: 2px solid var(--ocre); outline-offset: 2px; }
+.comparadores { display: grid; grid-template-columns: 2fr 3fr; gap: 20px; align-items: start; margin-bottom: 20px; }
+.comparadores .comparador { margin-bottom: 0; }
+.comparador--retrato img { aspect-ratio: 4 / 5; }
 .caso { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .caso figure { margin: 0; }
 .caso img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: #000; }
@@ -232,6 +235,8 @@ h3 { font-size: 27px; line-height: 1.2; }
   .trat-dos, .cards--2 { grid-template-columns: 1fr; gap: 32px; }
   .caso { grid-template-columns: 1fr; }
   .comparador img { aspect-ratio: 4 / 3; }
+  .comparador--retrato img { aspect-ratio: 4 / 5; }
+  .comparadores { grid-template-columns: 1fr; }
   .trat-img img { max-height: 420px; aspect-ratio: 16 / 10; }
 }
 
