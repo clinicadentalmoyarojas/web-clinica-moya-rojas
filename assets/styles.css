@@ -329,3 +329,8 @@ h3 { font-size: 27px; line-height: 1.2; }
 .cifras-trat ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px; text-align: center; }
 .cifras-trat strong { display: block; font-family: var(--serif); font-weight: 500; font-size: clamp(44px, 6vw, 64px); line-height: 1; font-variant-numeric: tabular-nums; }
 .cifras-trat span { display: block; margin-top: 8px; color: var(--ocre-claro); font-size: 15px; letter-spacing: .04em; }
+
+/* Rehabilitaciones: varios casos */
+.caso-tit { font-size: 1.5rem; margin: 36px 0 6px; }
+.comparadores--par { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) { .comparadores--par { grid-template-columns: 1fr; } }
