@@ -348,3 +348,7 @@ h3 { font-size: 27px; line-height: 1.2; }
 .firma__nombre { font-family: var(--serif, inherit); font-size: 1.5rem; }
 .firma__fecha { font-size: 14px; color: var(--texto-3); }
 @media (max-width: 560px) { .firma { flex-direction: column; align-items: flex-start; } }
+
+/* Casos en portada */
+.casos-portada .comparador { max-width: 1112px; margin: 0 auto; }
+.casos-portada__btns { justify-content: center; margin-top: 28px; }
